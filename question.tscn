@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://vje4ejs0lg1u"]
+
+[node name="Question" type="Label"]
+offset_right = 291.0
+offset_bottom = 143.0
+text = "123"

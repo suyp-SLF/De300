@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dmd4pfnqiv5sp"]
+
+[node name="Option" type="Label"]
+offset_right = 40.0
+offset_bottom = 23.0
+text = "test option"
